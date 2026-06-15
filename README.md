@@ -1,7 +1,7 @@
 # Obed Mortey Academic Article Portfolio
 
 This folder contains a polished one-page academic portfolio site for Obed
-Mortey's published research.
+Mortey's published research and Master's thesis.
 
 ## Featured publications
 
@@ -18,6 +18,14 @@ Mortey's published research.
    Published in **Archives of Gerontology and Geriatrics** on **August 16, 2025**.
 
    DOI: https://doi.org/10.1016/j.archger.2025.105992
+
+## Master's thesis
+
+**Social, lifestyle, and genetic determinants of multimorbidity clusters in middle-aged and older Canadian adults: An analysis of the CLSA data**
+
+Mortey, O. (2026). Thesis, Memorial University of Newfoundland.
+
+Thesis link: https://hdl.handle.net/20.500.14783/15829
 
 ## Optional edits
 

@@ -254,6 +254,22 @@ h3 {
   color: var(--muted);
 }
 
+.thesis-band {
+  border-top: 1px solid var(--line);
+}
+
+.thesis-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  display: grid;
+  gap: 34px;
+  grid-template-columns: 240px minmax(0, 1fr);
+  margin-top: 28px;
+  padding: 30px;
+}
+
 .highlight-band,
 .contact-band {
   max-width: none;
@@ -349,6 +365,7 @@ h3 {
 
   .meta-grid,
   .publication,
+  .thesis-panel,
   .two-column,
   .highlight-band,
   .resource-grid {
