@@ -41,8 +41,8 @@ Mortey O. MSc thesis. St. John's: Memorial University of Newfoundland; 2026.
 ## Current research
 
 Polypharmacy, potentially inappropriate medication use (Beers 2023,
-STOPP/START) and frailty in older Canadian adults, using Canadian Longitudinal
-Study on Aging data. Analysis in progress; details on the
+STOPP/START) and frailty in older adults, using a publicly available dataset.
+Analysis in progress; details on the
 [site](https://obedmortey.github.io/academic-article-portfolio/#research).
 
 ---
